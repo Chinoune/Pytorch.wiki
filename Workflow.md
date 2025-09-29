@@ -22,6 +22,12 @@ Utilisation de Colab pour exécuter les notebooks
 Ainsi tu continues à exécuter le code dans Colab, mais la source reste dans GitHub.
 
 ## resumé des commandes GIT
+Key idea:
+Stage = prepare changes.
+Local = your personal copy with commits.
+Remote = the shared copy on a server.
+Origin = the default label for that remote you used to clone locally
+
 | Category | Command | Description | Notes / Tips |
 |----------|---------|-------------|--------------|
 | **Setup & Config** | `git --version` | Check installed Git version | Run once to confirm install |
