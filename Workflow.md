@@ -40,7 +40,7 @@ Origin = the default label for that remote you used to clone locally
    git rebase origin/main   # keep branch up to date
 2. **Develop: edit → stage → commit locally.**
 
-3. ** Before sharing:**
+3. **Before sharing:**
 
    ```bash
    git push origin feature/my-task
