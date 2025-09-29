@@ -23,10 +23,48 @@ Ainsi tu continues à exécuter le code dans Colab, mais la source reste dans Gi
 
 ## resumé des commandes GIT
 Key idea:
+
 Stage = prepare changes.
+
 Local = your personal copy with commits.
+
 Remote = the shared copy on a server.
+
 Origin = the default label for that remote you used to clone locally
+
+## 🔹 Natural Chronological Order in Daily Work
+1. **Start of session:**  
+   ```bash
+   git fetch origin
+   git checkout feature/my-task
+   git rebase origin/main   # keep branch up to date
+2. **Develop: edit → stage → commit locally.**
+
+3. ** Before sharing:**
+
+bash
+git push origin feature/my-task
+
+4. **If the team has pushed new changes while you were working:**
+
+bash
+git fetch origin
+git rebase origin/main   # or: git pull --rebase
+
+5. **Finalize via Pull Request → reviewer merges into main.**
+
+##   Key Points
+fetch = see what’s new (safe, no change to your work).
+
+commit = record your own progress locally.
+
+push = publish your commits to the shared remote.
+
+pull = fetch + merge the new shared work into your branch.
+
+rebase = move your local commits on top of the latest base branch for a clean history.
+
+
 
 | Category | Command | Description | Notes / Tips |
 |----------|---------|-------------|--------------|
