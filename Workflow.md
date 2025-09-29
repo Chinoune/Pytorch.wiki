@@ -42,18 +42,19 @@ Origin = the default label for that remote you used to clone locally
 
 3. ** Before sharing:**
 
-bash
-git push origin feature/my-task
+   ```bash
+   git push origin feature/my-task
 
 4. **If the team has pushed new changes while you were working:**
 
-bash
-git fetch origin
-git rebase origin/main   # or: git pull --rebase
+   ```bash
+   git fetch origin
+   git rebase origin/main   # or: git pull --rebase
 
 5. **Finalize via Pull Request → reviewer merges into main.**
 
 ##   Key Points
+
 fetch = see what’s new (safe, no change to your work).
 
 commit = record your own progress locally.
